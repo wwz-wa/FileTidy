@@ -1,0 +1,30 @@
+拾整 FileTidy 第三方组件许可声明
+版本：1.2.1
+
+本软件使用以下第三方组件。各组件的版权归其各自作者所有，并按其自身许可证授权。
+
+1. PySide6 Essentials 6.8.3
+   - 组件：PySide6、Shiboken6 及相关 Qt 6.8.3 运行库
+   - 许可证：LGPL-3.0-only（本发布选择 LGPLv3 路径）
+   - 版权：Qt for Python Team / The Qt Company Ltd. 及其贡献者
+   - 说明：Qt/PySide6 库以独立动态库形式随绿色版放在程序目录的 _internal
+     子目录中。用户可以为调试修改后的库重新替换这些兼容动态库，无需修改主程序。
+   - 许可证原文：LICENSES/LGPL-3.0.txt 和 LICENSES/GPL-3.0.txt
+
+2. Python 3.14
+   - 许可证：Python Software Foundation License Version 2
+   - 版权：Python Software Foundation 及其贡献者
+   - 许可证原文：LICENSES/PYTHON-2.0.txt
+
+3. PyInstaller 打包引导程序
+   - 许可证：GPLv2 及 PyInstaller 引导程序例外条款
+   - 版权：PyInstaller Development Team
+   - 该组件仅用于生成 Windows 可执行文件，不影响本软件自有源代码的授权。
+
+4. Qt 运行库内含的其他第三方库
+   - Qt 可能包含 zlib、PCRE2、OpenSSL 等第三方组件；其许可声明随对应 Qt
+     开源分发包提供，并遵循各自许可证。本软件不修改这些组件。
+
+本软件自有代码按根目录 LICENSE（最终用户许可与使用条款）授权。第三方组件
+的开源许可证条款优先适用于对应组件。本声明不构成法律意见；公开大规模商业
+分发前，建议由专业人员复核许可证合规性。

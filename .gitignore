@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+
+# 测试与覆盖率
+.coverage
+coverage.json
+htmlcov/
+
+# 构建产物
+build/
+dist/
+
+# 运行时生成目录（用户设置、日志、软件回收站、示例与测试残留）
+data/
+logs/
+.trash/
+
+# 本地工具与 IDE 配置（不随仓库分发）
+.codeartsdoer/
+.security/
+.QT_QPA_PLATFORM_PLUGIN_PATH
+
+# 临时文件
+*.tmp

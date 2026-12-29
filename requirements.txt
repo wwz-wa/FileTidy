@@ -1,0 +1,2 @@
+# 运行时依赖：仅包含 Qt 必需组件，不安装 WebEngine、QML 等完整版组件
+PySide6-Essentials>=6.8,<6.9
